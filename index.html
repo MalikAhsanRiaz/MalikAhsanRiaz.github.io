@@ -149,6 +149,14 @@ nav .wrap{justify-content:center;padding-top:10px;padding-bottom:10px}
 body{padding-top:86px}
 nav a{cursor:pointer}
 @media(max-width:640px){nav{border-radius:22px;top:8px}body{padding-top:118px}}
+
+/* navbar horizontal slide */
+nav .wrap{flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;
+ -webkit-overflow-scrolling:touch;scroll-behavior:smooth;touch-action:pan-x;
+ justify-content:flex-start;padding-left:18px;padding-right:18px}
+nav .wrap::-webkit-scrollbar{display:none}
+nav .wrap>div{display:flex;flex-wrap:nowrap;align-items:center}
+nav a{flex:0 0 auto;white-space:nowrap}
 </style></head><body>
 <canvas id="particles"></canvas>
 <nav><div class="wrap">
