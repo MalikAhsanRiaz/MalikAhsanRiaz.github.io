@@ -138,6 +138,17 @@ header{padding-left:8px;padding-right:8px}
  section{padding-left:4px;padding-right:4px}
 }
 @media(max-width:380px){.stats{grid-template-columns:1fr}nav a{font-size:12px;margin:0 4px}}
+
+/* movable floating navbar */
+nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:999;
+ width:min(96vw,980px);border-radius:999px;border:1px solid rgba(255,46,77,.45);
+ background:rgba(10,5,8,.82);backdrop-filter:blur(14px);cursor:grab;touch-action:none;
+ box-shadow:0 12px 40px rgba(0,0,0,.6),0 0 24px rgba(255,30,60,.18)}
+nav:active{cursor:grabbing}
+nav .wrap{justify-content:center;padding-top:10px;padding-bottom:10px}
+body{padding-top:86px}
+nav a{cursor:pointer}
+@media(max-width:640px){nav{border-radius:22px;top:8px}body{padding-top:118px}}
 </style></head><body>
 <canvas id="particles"></canvas>
 <nav><div class="wrap">
@@ -347,4 +358,24 @@ function rs(){W=c.width=innerWidth;H=c.height=innerHeight}rs();addEventListener(
 for(let i=0;i<70;i++)P.push({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:Math.random()*2+0.6,s:Math.random()*0.6+0.15,o:Math.random()*0.7+0.2});
 (function loop(){x.clearRect(0,0,W,H);P.forEach(p=>{p.y-=p.s;if(p.y<-5){p.y=H+5;p.x=Math.random()*W}
 x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fillStyle=`rgba(255,46,77,${p.o})`;x.shadowColor='#ff2e4d';x.shadowBlur=8;x.fill()});requestAnimationFrame(loop)})();
-</script></body></html>
+</script>
+<script>
+// movable navbar: drag it anywhere, double-click to reset
+(function(){var nav=document.querySelector('nav');if(!nav)return;
+var drag=false,sx,sy,ox,oy;
+function start(e){if(e.target.tagName==='A')return;drag=true;
+ var p=e.touches?e.touches[0]:e;var r=nav.getBoundingClientRect();
+ sx=p.clientX;sy=p.clientY;ox=r.left;oy=r.top;
+ nav.style.transform='none';nav.style.left=ox+'px';nav.style.top=oy+'px';}
+function move(e){if(!drag)return;var p=e.touches?e.touches[0]:e;
+ var x=Math.min(Math.max(4,ox+p.clientX-sx),innerWidth-nav.offsetWidth-4);
+ var y=Math.min(Math.max(4,oy+p.clientY-sy),innerHeight-nav.offsetHeight-4);
+ nav.style.left=x+'px';nav.style.top=y+'px';e.preventDefault();}
+function end(){drag=false}
+nav.addEventListener('mousedown',start);nav.addEventListener('touchstart',start,{passive:true});
+addEventListener('mousemove',move);addEventListener('touchmove',move,{passive:false});
+addEventListener('mouseup',end);addEventListener('touchend',end);
+nav.addEventListener('dblclick',function(){nav.style.left='50%';nav.style.top='14px';nav.style.transform='translateX(-50%)';});
+})();
+</script>
+</body></html>
