@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Malik Ahsan Riaz — Cyber Security Student & AI Security Researcher</title>
+<meta name="description" content="Portfolio of Malik Ahsan Riaz: EvoRed, PromptWorm, GhostSense — unique AI security and privacy research projects.">
+<style>
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:#050505;color:#fdf2f3;margin:0;line-height:1.65}
+::selection{background:#c1121f;color:#000}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:10;background:rgba(5,5,5,.88);backdrop-filter:blur(10px);border-bottom:1px solid #3d0a10}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px}
+.logo{font-weight:800;letter-spacing:.5px}.logo span{color:#ff2e4d}
+nav a{color:#e8d5d8;text-decoration:none;margin-left:22px;font-size:15px}
+nav a:hover{color:#ff2e4d}
+header{padding:86px 0 54px;text-align:center;background:radial-gradient(700px 340px at 50% -60px,rgba(193,18,31,.22),transparent 70%)}
+.avatar{width:150px;height:150px;object-fit:cover;object-position:center 18%;border-radius:50%;margin:0 auto 20px;background:linear-gradient(135deg,#780000,#ff2e4d);display:flex;align-items:center;justify-content:center;font-size:48px;font-weight:800;color:#000;box-shadow:0 0 0 4px #050505,0 0 0 6px #c1121f,0 18px 50px rgba(193,18,31,.35)}
+h1{font-size:46px;margin:0 0 6px;letter-spacing:-.5px}
+h1 .gold{background:linear-gradient(90deg,#c1121f,#ff2e4d,#ffb3c1);-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{color:#ff6b81;font-size:20px;margin:0 0 14px;font-weight:600}
+.tagline{color:#c9a9ad;max-width:680px;margin:0 auto 26px;font-size:17px}
+.btn{display:inline-block;background:linear-gradient(135deg,#c1121f,#ff2e4d);color:#000;text-decoration:none;padding:12px 26px;border-radius:12px;margin:4px;font-weight:700;transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(193,18,31,.35)}
+.btn.alt{background:transparent;color:#ff2e4d;border:1px solid #5c0a12}
+.stats{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:40px}
+.statbox{background:#0d0d0d;border:1px solid #3d0a10;border-radius:16px;padding:16px 26px;min-width:150px}
+.statbox b{display:block;font-size:30px;color:#ff2e4d}
+.statbox span{color:#c9a9ad;font-size:13.5px}
+section{padding:46px 0}
+h2{font-size:30px;margin:0 0 8px}h2 .gold{color:#ff2e4d}
+.lead{color:#c9a9ad;margin:0 0 26px;max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.card{background:linear-gradient(180deg,#101010,#0a0a0a);border:1px solid #3d0a10;border-radius:20px;padding:26px;display:flex;flex-direction:column;transition:.25s}
+.card:hover{transform:translateY(-5px);border-color:#c1121f;box-shadow:0 18px 44px rgba(0,0,0,.65),0 0 0 1px rgba(193,18,31,.25)}
+.card h3{margin:0 0 8px;font-size:22px}.card p{color:#e8d5d8;flex:1;margin:0 0 14px}
+.result{background:#000;border:1px solid #2b060b;border-left:3px solid #c1121f;border-radius:10px;padding:11px 14px;font-size:14px;margin-bottom:14px;color:#e8d5d8}
+.result b{color:#ff2e4d}
+.tags{margin-bottom:16px}.tag{display:inline-block;background:#2b060b;color:#ff6b81;border:1px solid #3d0a10;border-radius:999px;padding:3px 11px;font-size:12.5px;margin:2px}
+.card a{color:#ff2e4d;text-decoration:none;font-weight:700}
+.card a:hover{text-decoration:underline}
+.soon{color:#9a6a70;font-weight:600}
+.skills{display:flex;flex-wrap:wrap;gap:10px}
+.skill{background:#101010;border:1px solid #3d0a10;border-radius:12px;padding:10px 17px;transition:.2s}
+.skill:hover{border-color:#c1121f;color:#ff2e4d}
+.timeline{border-left:2px solid #3d0a10;margin-left:8px;padding-left:28px}
+.tl{position:relative;padding-bottom:26px}
+.tl::before{content:'';position:absolute;left:-37px;top:6px;width:14px;height:14px;border-radius:50%;background:#ff2e4d;box-shadow:0 0 0 4px #050505}
+.tl b{color:#ff2e4d}.tl p{color:#c9a9ad;margin:4px 0 0}
+.about{color:#e8d5d8;max-width:780px;font-size:17px}
+.cta{text-align:center;background:linear-gradient(180deg,#100406,#0a0a0a);border:1px solid #3d0a10;border-radius:24px;padding:44px 24px}
+footer{padding:38px 0 56px;text-align:center;color:#9a6a70;border-top:1px solid #2b060b;margin-top:24px;font-size:14.5px}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:640px){
+h1{font-size:32px}header{padding:48px 0 36px}
+nav .wrap{flex-direction:column;gap:8px}nav a{margin:0 7px;font-size:13.5px}
+.avatar{width:122px;height:122px}
+.role{font-size:17px}.tagline{font-size:15.5px}
+.btn{display:block;margin:8px auto;max-width:320px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.statbox{min-width:0;padding:13px 8px}.statbox b{font-size:24px}
+section{padding:34px 0}h2{font-size:25px}
+.grid,.certgrid{grid-template-columns:1fr}
+.card,.cert{padding:20px}
+.timeline{padding-left:22px}.tl::before{left:-31px}
+}
+
+#particles{position:fixed;inset:0;z-index:-1;opacity:.55}
+.cursor{display:inline-block;width:3px;height:1em;background:#ff2e4d;vertical-align:-2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.certgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.cert{background:linear-gradient(180deg,#120608,#0a0a0a);border:1px solid #3d0a10;border-radius:16px;padding:20px;transition:.25s}
+.cert:hover{border-color:#c1121f;transform:translateY(-4px)}
+.cert .badge{font-size:30px}
+.cert h3{margin:8px 0 4px;font-size:18px}
+.cert p{color:#c9a9ad;margin:0;font-size:14.5px}
+.marquee{overflow:hidden;white-space:nowrap;border-top:1px solid #2b060b;border-bottom:1px solid #2b060b;padding:14px 0;margin-top:10px}
+.marquee div{display:inline-block;animation:scroll 26s linear infinite;color:#9a6a70;font-weight:700;letter-spacing:2px}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.card{transform-style:preserve-3d;will-change:transform}
+
+/* ===== VIP polish ===== */
+body{background:radial-gradient(900px 500px at 85% -100px,rgba(193,18,31,.16),transparent 60%),radial-gradient(800px 460px at -10% 30%,rgba(120,0,0,.14),transparent 60%),#050505}
+::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:#0a0a0a}
+::-webkit-scrollbar-thumb{background:linear-gradient(#780000,#c1121f);border-radius:8px}
+h2{letter-spacing:-.4px}
+h2::after{content:'';display:block;width:64px;height:3px;margin-top:10px;border-radius:3px;background:linear-gradient(90deg,#c1121f,#ff2e4d,transparent)}
+.card,.cert,.statbox{background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));backdrop-filter:blur(8px);box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 14px 34px rgba(0,0,0,.5)}
+.card{position:relative;overflow:hidden}
+.card::before{content:'';position:absolute;top:0;left:-80%;width:55%;height:100%;background:linear-gradient(105deg,transparent,rgba(255,46,77,.13),transparent);transform:skewX(-18deg);transition:left .65s ease}
+.card:hover::before{left:130%}
+.avatar{animation:ringPulse 3.2s ease-in-out infinite}
+@keyframes ringPulse{0%,100%{box-shadow:0 0 0 4px #050505,0 0 0 6px #c1121f,0 18px 50px rgba(193,18,31,.35)}50%{box-shadow:0 0 0 4px #050505,0 0 0 7px #ff2e4d,0 18px 64px rgba(255,46,77,.55)}}
+.btn{position:relative;overflow:hidden;box-shadow:0 10px 30px rgba(193,18,31,.35)}
+.btn::after{content:'';position:absolute;top:0;left:-70%;width:45%;height:100%;background:linear-gradient(105deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);transition:left .55s ease}
+.btn:hover::after{left:140%}
+.badge-ceh{display:inline-block;background:linear-gradient(135deg,#780000,#c1121f);color:#fff;border:1px solid #ff2e4d;border-radius:999px;padding:6px 18px;font-weight:800;letter-spacing:1.2px;font-size:13px;margin-bottom:16px;box-shadow:0 8px 26px rgba(193,18,31,.45)}
+nav{box-shadow:0 10px 34px rgba(0,0,0,.55)}
+.logo{letter-spacing:2.5px}
+.skill{backdrop-filter:blur(6px)}
+.cta{box-shadow:0 24px 60px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.06)}
+</style></head><body>
+<canvas id="particles"></canvas>
+<nav><div class="wrap">
+  <div class="logo">MALIK<span>.</span>SECURITY</div>
+  <div><a href="#about">About</a><a href="#certs">Certifications</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#journey">Journey</a><a href="https://github.com/Malik-Ahsan-Riaz">GitHub</a><a href="https://www.linkedin.com/in/muhammad-ahsan-riaz-8385a43b2">LinkedIn</a></div>
+</div></nav>
+<div class="wrap">
+<header>
+  <img class="avatar" src="profile.jpg" alt="Malik Ahsan Riaz">
+  <h1>Malik <span class="gold">Ahsan Riaz</span></h1>
+  <p class="role"><span id="typed"></span><span class="cursor"></span></p>
+  <p style="color:#9a6a70;margin:0 0 14px">📍 Kot Addu, Pakistan · BS Cyber Security, The Islamia University of Bahawalpur</p>
+  <p class="tagline">I build security tools nobody else is building — self-evolving AI red teams,
+  prompt-injection worms, and through-wall WiFi sensing defenses. Research first, defense always.</p>
+  <a class="btn" href="https://github.com/Malik-Ahsan-Riaz">GitHub Profile</a>
+  <a class="btn alt" href="#projects">Explore Projects</a>
+  <a class="btn alt" href="https://www.linkedin.com/in/muhammad-ahsan-riaz-8385a43b2">LinkedIn</a>
+  <div class="stats">
+    <div class="statbox"><b data-count="3">0</b><span>Published GitHub projects</span></div>
+    <div class="statbox"><b><span data-count="83">0</span>%</b><span>EvoRed evolved attack success</span></div>
+    <div class="statbox"><b><span data-count="100">0</span>%</b><span>GhostSense detection accuracy</span></div>
+    <div class="statbox"><b data-count="4">0</b><span>Languages in EvoRed attacks</span></div>
+  </div>
+</header>
+<div class="marquee"><div>ETHICAL HACKING ✦ AI SECURITY ✦ RED TEAMING ✦ NETWORK SECURITY ✦ VULNERABILITY ASSESSMENT ✦ PROMPT INJECTION ✦ KALI LINUX ✦ ETHICAL HACKING ✦ AI SECURITY ✦ RED TEAMING ✦ NETWORK SECURITY ✦ VULNERABILITY ASSESSMENT ✦ PROMPT INJECTION ✦ KALI LINUX ✦&nbsp;</div></div>
+
+<section id="about" class="reveal">
+  <h2>About <span class="gold">Me</span></h2>
+  <p class="about">I'm a Certified Ethical Hacker (CEH, EC-Council) and BS Cyber Security undergraduate at The Islamia University of Bahawalpur, Pakistan, researching the security of AI systems. Seeking an internship or entry-level role in cybersecurity to apply my skills and grow through real-world experience.
+  My work focuses on a simple observation: most AI defenses are built for English, but attackers —
+  and users — speak many languages. EvoRed explores what happens when an attacker evolves across
+  languages. I believe in lab-only research, written permission, and building defenses, not just attacks.</p>
+</section>
+
+<section id="certs" class="reveal">
+  <h2>Certifications &amp; <span class="gold">Credentials</span></h2>
+  <p class="lead">Certified Ethical Hacker with Cisco networking credentials — offense and networks, both covered.</p>
+  <div class="certgrid">
+    <div class="cert"><div class="badge">🏆</div><h3>Certified Ethical Hacker (CEH)</h3><p>EC-Council</p></div>
+    <div class="cert"><div class="badge">🛡️</div><h3>Cisco Ethical Hacker</h3><p>Cisco Networking Academy</p></div>
+    <div class="cert"><div class="badge">🌐</div><h3>CCNA: Introduction to Networks</h3><p>Cisco Networking Academy</p></div>
+    <div class="cert"><div class="badge">🔧</div><h3>Cisco Network Technician Career Path</h3><p>Cisco Networking Academy</p></div>
+    <div class="cert"><div class="badge">🔐</div><h3>Introduction to Cyber Security</h3><p>Cisco Networking Academy</p></div>
+    <div class="cert"><div class="badge">🎓</div><h3>BS Cyber Security (2024–2028)</h3><p>The Islamia University of Bahawalpur</p></div>
+  </div>
+</section>
+
+<section id="projects" class="reveal">
+  <h2>Featured <span class="gold">Projects</span></h2>
+  <p class="lead">Every project is open source, tested, and documented with installation
+  instructions for Windows and Kali Linux.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>🧬 EvoRed</h3>
+      <p>A self-evolving multilingual AI red team. A genetic algorithm evolves attack payloads
+      across English, Roman Urdu, Urdu and code-switched language to bypass LLM defenses —
+      then adapts again when the defense learns. Includes real-LLM mode via Ollama.</p>
+      <div class="result">Simulation: attack success <b>21% → 83%</b> vs English-only defense · adapts to <b>58%</b> after the defense learns</div>
+      <div class="tags"><span class="tag">AI Red Teaming</span><span class="tag">Genetic Algorithms</span><span class="tag">LLM Security</span><span class="tag">Ollama</span><span class="tag">Python</span></div>
+      <a href="https://github.com/Malik-Ahsan-Riaz/evored">View on GitHub →</a>
+    </div>
+    <div class="card">
+      <h3>🪱 PromptWorm</h3>
+      <p>A self-propagating prompt injection that spreads through a network of 12 AI agents —
+      a worm made of words. Includes the sanitizer defense that stops it at patient zero.</p>
+      <div class="result">No defense: <b>10/12 agents infected (83%)</b> · With defense: <b>1/12 (8%)</b></div>
+      <div class="tags"><span class="tag">Prompt Injection</span><span class="tag">Multi-Agent AI</span><span class="tag">Simulation</span></div>
+      <a href="https://github.com/Malik-Ahsan-Riaz/promptworm">View on GitHub →</a>
+    </div>
+    <div class="card">
+      <h3>👻 GhostSense</h3>
+      <p>Lab simulation of through-wall human presence detection from WiFi signal fluctuations —
+      no camera needed — and the signal-randomization privacy defense that defeats it.</p>
+      <div class="result">Detector accuracy <b>100%</b> without defense · <b>48%</b> (coin flip) with defense</div>
+      <div class="tags"><span class="tag">WiFi Sensing</span><span class="tag">Privacy</span><span class="tag">CSI</span></div>
+      <a href="https://github.com/Malik-Ahsan-Riaz/ghostsense">View on GitHub →</a>
+    </div>
+    <div class="card">
+      <h3>🛡️ CamGuard Lab</h3>
+      <p>Detects camphishing pages — fake camera-permission traps — using lure language,
+      shortened links and brand-impersonation domains, with a 0–100 risk score.</p>
+      <div class="result">Real link: <b>0/100 ALLOW</b> · Fake lure link: <b>100/100 BLOCK</b></div>
+      <div class="tags"><span class="tag">Phishing Detection</span><span class="tag">Awareness</span><span class="tag">Defense</span></div>
+      <span class="soon">Local project — GitHub repo coming soon</span>
+    </div>
+    <div class="card">
+      <h3>🤖 MalikGPT</h3>
+      <p>A private, ChatGPT-style AI chat that runs 100% locally via Ollama — your model,
+      your personality settings, your data never leaves your PC.</p>
+      <div class="result">Runs <b>offline</b> · No account · <b>Roman Urdu</b> friendly</div>
+      <div class="tags"><span class="tag">Local LLM</span><span class="tag">Ollama</span><span class="tag">Privacy</span></div>
+      <span class="soon">Local project — GitHub repo coming soon</span>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <h2>Hands-On <span class="gold">Lab Work</span></h2>
+  <p class="lead">Practical security work with industry-standard tools.</p>
+  <div class="grid">
+    <div class="card"><h3>🔎 Network Scanning &amp; Enumeration</h3><p>Host discovery, port scanning and service enumeration with Nmap to map network attack surfaces.</p><div class="tags"><span class="tag">Nmap</span><span class="tag">Recon</span></div></div>
+    <div class="card"><h3>📡 Packet Analysis</h3><p>Captured and analyzed network traffic with Wireshark to inspect protocols and identify suspicious activity.</p><div class="tags"><span class="tag">Wireshark</span><span class="tag">TCP/IP</span></div></div>
+    <div class="card"><h3>🕸️ Network Design &amp; Configuration</h3><p>Designed and configured simulated networks with routing and switching in Cisco Packet Tracer.</p><div class="tags"><span class="tag">Cisco</span><span class="tag">Routing &amp; Switching</span></div></div>
+    <div class="card"><h3>🐉 Vulnerability Assessment</h3><p>Identified and documented common vulnerabilities using Kali Linux security tools.</p><div class="tags"><span class="tag">Kali Linux</span><span class="tag">Vuln Assessment</span></div></div>
+    <div class="card"><h3>🕷️ Web Application Testing</h3><p>Intercepted and analyzed web traffic, tested inputs and session handling in lab environments with Burp Suite.</p><div class="tags"><span class="tag">Burp Suite</span><span class="tag">Web Security</span></div></div>
+    <div class="card"><h3>🔑 Password Security Auditing</h3><p>Audited password strength and hash security in controlled labs to understand weak-credential risks and defenses.</p><div class="tags"><span class="tag">Hashcat</span><span class="tag">John the Ripper</span></div></div>
+    <div class="card"><h3>📶 Wireless Security Labs</h3><p>Studied WiFi security, WPA2 handshake concepts and rogue access point risks in isolated lab setups.</p><div class="tags"><span class="tag">Aircrack-ng</span><span class="tag">WiFi Security</span></div></div>
+    <div class="card"><h3>🧭 Recon &amp; OSINT</h3><p>Gathered and organized publicly available information about lab targets to map exposure before testing.</p><div class="tags"><span class="tag">OSINT</span><span class="tag">Enumeration</span></div></div>
+    <div class="card"><h3>💉 SQL Injection Testing (SQLMap)</h3><p>Hands-on CEH training with SQLMap in lab environments — detecting SQL injection weaknesses and learning how to defend web applications against them.</p><div class="tags"><span class="tag">SQLMap</span><span class="tag">OWASP</span><span class="tag">Web Security</span></div></div>
+    <div class="card"><h3>🐛 Bug Bounty &amp; Responsible Disclosure</h3><p>Active interest in bug bounty platforms (HackerOne, Bugcrowd, Intigriti) and responsible vulnerability disclosure — learning web security through authorized labs and OWASP Top 10.</p><div class="tags"><span class="tag">Bug Bounty</span><span class="tag">HackerOne</span><span class="tag">Responsible Disclosure</span></div></div>
+    <div class="card"><h3>📣 Security Awareness Content</h3><p>Publishes cybersecurity awareness and learning content on LinkedIn — roadmaps, USB attack alerts, and tool guides for students and beginners.</p><div class="tags"><span class="tag">LinkedIn</span><span class="tag">Awareness</span><span class="tag">Community</span></div></div>
+  </div>
+</section>
+
+<section id="skills" class="reveal">
+  <h2>Skills &amp; <span class="gold">Expertise</span></h2>
+  <p class="lead">Focused on the security of AI systems — where the next decade of attacks will happen.</p>
+  <div class="skills">
+    <span class="skill">AI / LLM Security</span><span class="skill">Red Teaming</span>
+    <span class="skill">Prompt Injection Research</span><span class="skill">Python</span>
+    <span class="skill">Kali Linux</span><span class="skill">WiFi / CSI Sensing</span>
+    <span class="skill">Phishing Detection</span><span class="skill">Genetic Algorithms</span>
+    <span class="skill">Local LLMs (Ollama)</span><span class="skill">Git &amp; GitHub</span>
+    <span class="skill">Security Awareness</span><span class="skill">Technical Writing</span><span class="skill">Nmap</span><span class="skill">Wireshark</span><span class="skill">Cisco Packet Tracer</span><span class="skill">Network Security</span><span class="skill">Vulnerability Assessment</span><span class="skill">Burp Suite</span><span class="skill">Hashcat</span><span class="skill">Aircrack-ng</span><span class="skill">OSINT</span><span class="skill">Linux</span><span class="skill">SQLMap</span><span class="skill">OWASP Top 10</span><span class="skill">Bug Bounty</span>
+  </div>
+</section>
+
+<section id="journey" class="reveal">
+  <h2>Research <span class="gold">Journey</span></h2>
+  <p class="lead">One question drives everything: what happens when attackers evolve faster than defenses?</p>
+  <div class="timeline">
+    <div class="tl"><b>EvoRed — the flagship</b>
+      <p>Started with a simple observation: LLM guardrails are built for English, but users and
+      attackers speak Roman Urdu, Urdu and code-switched language. Built a genetic algorithm that
+      evolves attacks across languages, then added real-LLM validation via Ollama.</p></div>
+    <div class="tl"><b>PromptWorm — when agents infect agents</b>
+      <p>Explored self-propagating prompt injection across a simulated multi-agent network,
+      and the sanitizer defense that contains it.</p></div>
+    <div class="tl"><b>GhostSense — privacy beyond the wall</b>
+      <p>Simulated through-wall WiFi presence sensing and showed how signal randomization
+      collapses detector accuracy to a coin flip.</p></div>
+    <div class="tl"><b>Next: real-world validation</b>
+      <p>Running EvoRed against real local models, ML-classifier defenses, and more regional
+      languages — Punjabi, Pashto and Sindhi.</p></div>
+  </div>
+</section>
+
+
+<section class="reveal">
+  <div class="cta">
+    <h2>Let's <span class="gold">Connect</span></h2>
+    <p class="lead" style="margin:0 auto 22px">Interested in AI security research, collaboration, or my projects?
+    Everything is open source on GitHub.</p>
+    <a class="btn" href="https://github.com/Malik-Ahsan-Riaz">github.com/Malik-Ahsan-Riaz</a>
+    <a class="btn alt" href="mailto:developwithahsan@gmail.com">developwithahsan@gmail.com</a>
+    <a class="btn alt" href="https://www.linkedin.com/in/muhammad-ahsan-riaz-8385a43b2">LinkedIn Profile</a>
+  </div>
+</section>
+
+<footer>
+  <p>© Malik Ahsan Riaz · Cyber Security Student &amp; AI Security Researcher</p>
+  <p>All projects are lab-only research tools. Only test systems you own or have written permission to test.</p>
+</footer>
+</div>
+<script>
+
+// Gold particles
+const cv=document.getElementById('particles'),cx=cv.getContext('2d');let W,H,pts=[];
+function resize(){W=cv.width=innerWidth;H=cv.height=innerHeight}
+resize();addEventListener('resize',resize);
+for(let i=0;i<70;i++)pts.push({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:Math.random()*2+.4,s:Math.random()*.45+.12,o:Math.random()*.7+.2});
+(function draw(){cx.clearRect(0,0,W,H);pts.forEach(p=>{p.y-=p.s;if(p.y<-4){p.y=H+4;p.x=Math.random()*W}
+cx.beginPath();cx.arc(p.x,p.y,p.r,0,7);cx.fillStyle=`rgba(255,46,77,${p.o})`;cx.fill()});requestAnimationFrame(draw)})();
+// Typing roles
+const roles=['Certified Ethical Hacker (CEH)','AI Security Researcher','Red Teaming Enthusiast','Network Security Student'];
+let ri=0,ci=0,del=false;const typed=document.getElementById('typed');
+(function type(){const word=roles[ri];typed.textContent=word.slice(0,ci);
+if(!del){ci++;if(ci>word.length){del=true;return setTimeout(type,1600)}}
+else{ci--;if(ci===0){del=false;ri=(ri+1)%roles.length}}
+setTimeout(type,del?38:72)})();
+// Animated counters
+document.querySelectorAll('[data-count]').forEach(el=>{
+const target=+el.dataset.count;let n=0;const step=Math.max(1,Math.round(target/45));
+const t=setInterval(()=>{n+=step;if(n>=target){n=target;clearInterval(t)}el.textContent=n},28)});
+// Card tilt
+document.querySelectorAll('.card').forEach(card=>{
+card.addEventListener('mousemove',e=>{const r=card.getBoundingClientRect();
+const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+card.style.transform=`translateY(-5px) rotateY(${x*7}deg) rotateX(${-y*7}deg)`});
+card.addEventListener('mouseleave',()=>card.style.transform='')});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body></html>
