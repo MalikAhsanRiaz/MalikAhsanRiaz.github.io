@@ -4,7 +4,7 @@ Personal portfolio website of Malik Ahsan Riaz, cyber security student and
 AI security researcher. Showcases EvoRed, PromptWorm, GhostSense, CamGuard
 Lab and AR GPT.
 
-Planned live site (not published yet): https://malikahsanriaz.github.io
+Live site: https://malikahsanriaz.github.io
 
 ## Installation
 
