@@ -98,6 +98,16 @@ nav{box-shadow:0 10px 34px rgba(0,0,0,.55)}
 .logo{letter-spacing:2.5px}
 .skill{backdrop-filter:blur(6px)}
 .cta{box-shadow:0 24px 60px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.06)}
+
+/* VIP red theme boost */
+body{background:#030303;background-image:radial-gradient(900px 500px at 15% -5%,rgba(255,30,60,.20),transparent 60%),radial-gradient(900px 500px at 85% 10%,rgba(193,18,31,.16),transparent 60%),radial-gradient(700px 600px at 50% 110%,rgba(255,30,60,.12),transparent 60%)}
+h1,h2{background:linear-gradient(90deg,#fff,#ffb3c1,#ff2e4d);-webkit-background-clip:text;background-clip:text;color:transparent}
+.card{background:linear-gradient(160deg,rgba(255,46,77,.10),rgba(20,20,26,.9));border:1px solid rgba(255,46,77,.35);box-shadow:0 10px 40px rgba(255,30,60,.12);transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 50px rgba(255,30,60,.35)}
+.avatar{animation:pulseRing 2.4s infinite}
+@keyframes pulseRing{0%{box-shadow:0 0 0 4px #050505,0 0 0 6px #ff2e4d,0 0 35px rgba(255,46,77,.55)}50%{box-shadow:0 0 0 4px #050505,0 0 0 9px #ff2e4d,0 0 70px rgba(255,46,77,.9)}100%{box-shadow:0 0 0 4px #050505,0 0 0 6px #ff2e4d,0 0 35px rgba(255,46,77,.55)}}
+a{color:#ff5c7a}nav{border-bottom:1px solid rgba(255,46,77,.45);box-shadow:0 6px 30px rgba(255,30,60,.18)}
+#particles{position:fixed;inset:0;pointer-events:none;z-index:0}main,header,nav,footer{position:relative;z-index:1}
 </style></head><body>
 <canvas id="particles"></canvas>
 <nav><div class="wrap">
@@ -291,4 +301,10 @@ card.addEventListener('mouseleave',()=>card.style.transform='')});
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 </script>
-</body></html>
+<canvas id="particles"></canvas><script>
+const c=document.getElementById('particles'),x=c.getContext('2d');let W,H,P=[];
+function rs(){W=c.width=innerWidth;H=c.height=innerHeight}rs();addEventListener('resize',rs);
+for(let i=0;i<70;i++)P.push({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:Math.random()*2+0.6,s:Math.random()*0.6+0.15,o:Math.random()*0.7+0.2});
+(function loop(){x.clearRect(0,0,W,H);P.forEach(p=>{p.y-=p.s;if(p.y<-5){p.y=H+5;p.x=Math.random()*W}
+x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fillStyle=`rgba(255,46,77,${p.o})`;x.shadowColor='#ff2e4d';x.shadowBlur=8;x.fill()});requestAnimationFrame(loop)})();
+</script></body></html>
