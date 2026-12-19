@@ -157,6 +157,19 @@ nav .wrap{flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;scrollbar-width:non
 nav .wrap::-webkit-scrollbar{display:none}
 nav .wrap>div{display:flex;flex-wrap:nowrap;align-items:center}
 nav a{flex:0 0 auto;white-space:nowrap}
+
+/* navbar slide fix v2 */
+nav{overflow:hidden}
+nav .wrap{width:100%;max-width:none;margin:0;display:block;overflow-x:auto;overflow-y:hidden;
+ -webkit-overflow-scrolling:touch;touch-action:pan-x;scrollbar-width:none;cursor:auto}
+nav .wrap>div{display:flex;flex-wrap:nowrap;width:max-content;min-width:100%;
+ justify-content:center;align-items:center;padding:2px 6px}
+nav a{flex:0 0 auto;white-space:nowrap;margin:0 11px}
+@media(max-width:640px){
+ nav{width:96vw}
+ nav .wrap>div{justify-content:flex-start}
+ nav a{margin:0 9px;font-size:14px}
+}
 </style></head><body>
 <canvas id="particles"></canvas>
 <nav><div class="wrap">
@@ -380,8 +393,8 @@ function move(e){if(!drag)return;var p=e.touches?e.touches[0]:e;
  var y=Math.min(Math.max(4,oy+p.clientY-sy),innerHeight-nav.offsetHeight-4);
  nav.style.left=x+'px';nav.style.top=y+'px';e.preventDefault();}
 function end(){drag=false}
-nav.addEventListener('mousedown',start);nav.addEventListener('touchstart',start,{passive:true});
-addEventListener('mousemove',move);addEventListener('touchmove',move,{passive:false});
+nav.addEventListener('mousedown',start);
+addEventListener('mousemove',move);
 addEventListener('mouseup',end);addEventListener('touchend',end);
 nav.addEventListener('dblclick',function(){nav.style.left='50%';nav.style.top='14px';nav.style.transform='translateX(-50%)';});
 })();
